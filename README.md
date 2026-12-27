@@ -10,19 +10,20 @@
   </a>
 </p>
 
-<!-- Fixed & Clean Action Badges -->
+<!-- Self-Hosted Custom Glassmorphic Action Badges (Zero Timeout!) -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/ansh-sharma-it/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://portfolio-ansh-sharrmaa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.siyavastra.in/"><img src="https://img.shields.io/badge/Siya%20Vastra-Live%20Site-881337?style=for-the-badge&logo=safari&logoColor=white" alt="Siya Vastra Live" /></a>
-  <a href="https://leetcode.com/profile/Anshsharrmaa"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="mailto:ansh87624@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/ansh-sharma-it/"><img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/badge-linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;
+  <a href="https://portfolio-ansh-sharrmaa.vercel.app/"><img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/badge-portfolio.svg" alt="Portfolio" height="36" /></a>&nbsp;
+  <a href="https://www.siyavastra.in/"><img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/badge-siya-vastra.svg" alt="Siya Vastra Live" height="36" /></a>&nbsp;
+  <a href="https://leetcode.com/profile/Anshsharrmaa"><img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/badge-leetcode.svg" alt="LeetCode" height="36" /></a>&nbsp;
+  <a href="mailto:ansh87624@gmail.com"><img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/badge-email.svg" alt="Email" height="36" /></a>
 </p>
 
+<!-- Status Pills + Live Profile Views Counter -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ansharrmaa&label=Profile%20Views&color=1D4ED8&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Java%20%2F%20Backend%20SWE-10B981?style=flat-square" alt="Open to Work" />
-  <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-38BDF8?style=flat-square" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=Ansharrmaa&label=Profile%20Views&color=1D4ED8&style=flat-square" alt="Profile Views" height="24" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/pill-open-to-work.svg" alt="Open to Work" height="26" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/pill-location.svg" alt="Bengaluru, India" height="26" />
 </p>
 
 ---
@@ -69,12 +70,13 @@ public class AnshSharrmaa {
 ### 📊 Live GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ansharrmaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Ansh's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansharrmaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Ansharrmaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Ansh's GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Ansharrmaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ansharrmaa&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ansharrmaa&theme=tokyonight" height="175" alt="Profile Details Card" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ansharrmaa&theme=tokyonight&utcOffset=5.5" height="175" alt="Productive Time (IST)" />
 </p>
 
 <p align="center">
