@@ -1,69 +1,87 @@
-<h1 align="center">Hi 👋, I'm Ansh Sharrmaa</h1>
-<h3 align="center">Java Full-Stack Software Engineer • Bengaluru, Karnataka, India</h3>
+<!-- Dynamic Animated Header Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:0F1D3A,100:1D4ED8&height=210&section=header&text=Ansh%20Sharrmaa&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Full-Stack%20Software%20Engineer%20%E2%80%A2%20Bengaluru%2C%20India&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Ansh Sharrmaa Header" />
+</p>
+
+<!-- Dynamic Typing Animation -->
+<p align="center">
+  <a href="https://github.com/Ansharrmaa">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Java+21+%26+Spring+Boot+3.4+Backend+Engineer;Architecting+Siya+Vastra+(siyavastra.in)+in+Production;REST+APIs+%E2%80%A2+Microservices+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+SQL;NEC+2023+Winner+(IIT+Bombay)+%E2%80%A2+Open+to+SWE+Roles" alt="Typing SVG" />
+  </a>
+</p>
+
+<!-- Fixed & Clean Action Badges -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/ansh-sharma-it/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://portfolio-ansh-sharrmaa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.siyavastra.in/"><img src="https://img.shields.io/badge/Siya%20Vastra-Live%20Site-881337?style=for-the-badge&logo=safari&logoColor=white" alt="Siya Vastra Live" /></a>
+  <a href="https://leetcode.com/profile/Anshsharrmaa"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:ansh87624@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ansh-sharma-it/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://portfolio-ansh-sharrmaa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.siyavastra.in"><img src="https://img.shields.io/badge/Siya_Vastra-881337?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Siya Vastra Live" /></a>
-  <a href="https://leetcode.com/profile/Anshsharrmaa"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="mailto:ansh87624@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Ansharrmaa&label=Profile%20Views&color=1D4ED8&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Open%20to%20Work-Java%20%2F%20Backend%20SWE-10B981?style=flat-square" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-38BDF8?style=flat-square" alt="Location" />
 </p>
 
 ---
 
-### 👨‍💻 About Me
-- 🚀 **Java Full-Stack Software Engineer** focused on building scalable backend APIs and production-ready web applications.
-- ⚙️ Currently engineering **[Siya Vastra](https://www.siyavastra.in)** — a live luxury ethnic wear & handloom e-commerce platform powered by a **Java 21 / Spring Boot 3.4** backend API and a **React 18 / TypeScript** PWA frontend.
-- 🧠 Strong foundation in **OOP, Data Structures & Algorithms, DBMS, Operating Systems, and Computer Networks**.
-- 🏆 **Winner, NEC 2023 (IIT Bombay)** — Ranked **1st in Uttar Pradesh & 11th Nationally**.
-- 🎯 Open to **Java Developer / Backend / Full-Stack Software Engineer** roles in **Bengaluru & Remote**.
+### `Developer.java` — At a Glance
+
+```java
+public class AnshSharrmaa {
+    String role      = "Java Full-Stack Software Engineer";
+    String location  = "Bengaluru, Karnataka, India";
+    String[] backend = { "Java 21", "Spring Boot 3.4", "Microservices", "Hibernate/JPA", "REST APIs", "Node.js" };
+    String[] frontend = { "React 18", "TypeScript", "JavaScript", "Vite", "PWA" };
+    String[] data    = { "MySQL", "MongoDB", "SQL Optimization", "DBMS" };
+    String flagship  = "Siya Vastra (https://www.siyavastra.in)";
+    String highlight = "Winner, NEC 2023 (IIT Bombay) — 1st in UP, 11th Nationally";
+    boolean openToWork = true;
+}
+```
 
 ---
 
-### 🛠️ Tech Stack
-
-**Backend & Core**
-![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-0284C7?style=flat-square&logo=swagger&logoColor=white)
-
-**Frontend**
-![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Databases & Cloud**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-### 🚀 Featured Production Projects
-
-| Project | Stack | Highlights |
-| :--- | :--- | :--- |
-| **[Siya Vastra — Enterprise API](https://github.com/Ansharrmaa/Siya-Vastra-Enterprise-Commerce-API)** | `Java 21` `Spring Boot 3.4` `REST API` | Production backend API powering [siyavastra.in](https://www.siyavastra.in) with Swagger UI & scalable commerce endpoints. |
-| **[Siya Vastra — Commerce PWA](https://github.com/Ansharrmaa/Siya-Vastra-AI-Commerce-PWA)** | `React 18` `TypeScript` `Vite` `PWA` | Luxury handloom storefront featuring interactive Heritage Atlas (18 Indian regions), coupon engine & Ask Siya concierge. |
-| **[FreshFold](https://github.com/Ansharrmaa/FreshFold)** | `JavaScript` `Full-Stack` `PWA` | On-demand laundry SaaS with real-time order tracking, Cashfree payments & Twilio notifications. |
-| **[MindCare (SIH)](https://github.com/Ansharrmaa/SIH---Project---Development-of-a-Digital-Mental-Health-and-Psychological-Support-System)** | `JavaScript` `AI` `Full-Stack` | Digital mental health platform with counsellor booking, PHQ-9/GAD-7 assessments & peer support forum. |
-| **[Portfolio](https://github.com/Ansharrmaa/Portfolio---Ansh_Sharrmaa)** | `HTML` `CSS` `JavaScript` | Live developer portfolio deployed on [Vercel](https://portfolio-ansh-sharrmaa.vercel.app/). |
-
----
-
-### 📊 GitHub Stats
+### 🛠️ Engineering Stack
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ansharrmaa&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansharrmaa&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,nodejs,express,react,ts,js,vite,html,css&theme=dark" alt="Core Languages and Frameworks" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,aws,gcp,docker,git,github,postman,vscode&theme=dark" alt="Databases Cloud and Tools" />
+</p>
+
+---
+
+### 🚀 Featured Production Systems
+
+| Project | Architecture & Stack | Impact / Highlights |
+| :--- | :--- | :--- |
+| **[Siya Vastra — Enterprise API](https://github.com/Ansharrmaa/Siya-Vastra-Enterprise-Commerce-API)** | `Java 21` `Spring Boot 3.4` `REST API` `Swagger` | Production backend API powering **[siyavastra.in](https://www.siyavastra.in)** with scalable commerce endpoints & clean OpenAPI docs. |
+| **[Siya Vastra — Commerce PWA](https://github.com/Ansharrmaa/Siya-Vastra-AI-Commerce-PWA)** | `React 18` `TypeScript` `Vite` `PWA` | Luxury handloom storefront featuring interactive **Heritage Atlas** (18 Indian regions), coupon engine & **Ask Siya** concierge. |
+| **[FreshFold](https://github.com/Ansharrmaa/FreshFold)** | `JavaScript` `Full-Stack` `SaaS` `PWA` | On-demand laundry platform with real-time order tracking, **Cashfree** payments & **Twilio** SMS notifications. |
+| **[MindCare (SIH)](https://github.com/Ansharrmaa/SIH---Project---Development-of-a-Digital-Mental-Health-and-Psychological-Support-System)** | `JavaScript` `AI` `Full-Stack` | Digital mental health platform with counsellor booking, **PHQ-9/GAD-7** assessments & peer support forum. |
+| **[Tokenized Real Estate Engine](https://github.com/Ansharrmaa/Building-Tokenized-Real-Estate-Engine-)** | `Rust` `Flutter` `SQLite` | Cross-platform systems project combining backend indexing, search, and mobile/web clients. |
+
+---
+
+### 📊 Live GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ansharrmaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Ansh's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansharrmaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ansharrmaa&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ansharrmaa&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=1D4ED8&point=FFFFFF&area=true&hide_border=true" width="98%" alt="GitHub Activity Graph" />
+</p>
+
+<!-- Dynamic Animated Footer Wave -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,50:0F1D3A,100:070B14&height=110&section=footer" width="100%" alt="Footer Wave" />
 </p>
