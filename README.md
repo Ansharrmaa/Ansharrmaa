@@ -15,7 +15,7 @@
   <a href="https://www.linkedin.com/in/ansh-sharma-it/"><img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/badge-linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;
   <a href="https://portfolio-ansh-sharrmaa.vercel.app/"><img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/badge-portfolio.svg" alt="Portfolio" height="36" /></a>&nbsp;
   <a href="https://www.siyavastra.in/"><img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/badge-siya-vastra.svg" alt="Siya Vastra Live" height="36" /></a>&nbsp;
-  <a href="https://leetcode.com/profile/Anshsharrmaa"><img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/badge-leetcode.svg" alt="LeetCode" height="36" /></a>&nbsp;
+  <a href="https://leetcode.com/u/Anshsharrmaa/"><img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/badge-leetcode.svg" alt="LeetCode" height="36" /></a>&nbsp;
   <a href="mailto:ansh87624@gmail.com"><img src="https://raw.githubusercontent.com/Ansharrmaa/Ansharrmaa/main/badge-email.svg" alt="Email" height="36" /></a>
 </p>
 
