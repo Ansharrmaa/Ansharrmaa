@@ -70,7 +70,7 @@ public class AnshSharrmaa {
 ### 📊 Live GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Ansharrmaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Ansh's GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Ansharrmaa&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Ansh's GitHub Stats" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Ansharrmaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
 </p>
 
