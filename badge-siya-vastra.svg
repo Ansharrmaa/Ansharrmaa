@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="36" viewBox="0 0 176 36" role="img" aria-label="Siya Vastra Live">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4C0519"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="174.5" height="34.5" rx="9" fill="url(#bg)" stroke="#F59E0B" stroke-width="1.5"/>
+  <circle cx="20" cy="18" r="5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="20" cy="18" r="8" fill="none" stroke="#10B981" stroke-width="1.2" opacity="0.5">
+    <animate attributeName="r" values="5;10" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="36" y="22.5" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFBEB" letter-spacing="0.2">Siya Vastra · Live</text>
+</svg>
